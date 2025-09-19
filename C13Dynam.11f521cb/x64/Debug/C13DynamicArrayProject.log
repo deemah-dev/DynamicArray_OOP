@@ -1,0 +1,8 @@
+﻿  C13DynamicArrayProject.cpp
+C:\Users\user\source\repos\C13DynamicArrayProject\C13DynamicArrayProject.cpp(1,9): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+C:\Users\user\source\repos\C13DynamicArrayProject\C13DynamicArrayProject.cpp(2,9): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+C:\Users\user\source\repos\C13DynamicArrayProject\clsMyQueueArr.h(2,9): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'C13DynamicArrayProject.cpp')
+  
+C:\Users\user\source\repos\C13DynamicArrayProject\C13DynamicArrayProject.cpp(3,9): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  C13DynamicArrayProject.vcxproj -> C:\Users\user\source\repos\C13DynamicArrayProject\x64\Debug\C13DynamicArrayProject.exe
